@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paris 2050 — Carte interactive</title>
+  <meta name="description" content="Carte interactive : Académie du Climat, Bois de Boulogne et espaces verts du 16e arrondissement — vision écologique de Paris en 2050." />
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav">
+      <a class="brand" href="#top"><span></span>Paris 2050</a>
+      <div class="navlinks">
+        <a href="#carte">Carte</a>
+        <a href="#lieux">Lieux</a>
+        <a href="#conclusion">Conclusion</a>
+      </div>
+    </nav>
+    <section class="hero-grid">
+      <div class="hero-text">
+        <p class="kicker">Projet 2050 — Environnement</p>
+        <h1>Reconnecter Paris à ses espaces naturels</h1>
+        <p>Une carte interactive pour valoriser trois lieux déjà porteurs de transition écologique : le Bois de Boulogne, les espaces verts du 16e arrondissement et l’Académie du Climat.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#carte">Explorer la carte</a>
+          <a class="btn" href="#lieux">Lire le projet</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="./assets/bois-boulogne-lac.jpg" alt="Chemin arboré au Bois de Boulogne" />
+        <div><strong>Objectif 2050</strong><span>Transformer les espaces existants en refuges climatiques, sociaux et pédagogiques.</span></div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section intro">
+      <p class="label">Notre démarche</p>
+      <h2>Observer, comprendre, imaginer</h2>
+      <p>Notre équipe a visité principalement l’Académie du Climat, mais aussi le Bois de Boulogne et des espaces verts du 16e arrondissement. Ces lieux montrent que la transition écologique de Paris ne dépend pas seulement de nouvelles constructions : elle passe aussi par la valorisation de lieux déjà existants.</p>
+      <div class="stats">
+        <article><strong>3</strong><span>lieux observés</span></article>
+        <article><strong>2050</strong><span>horizon du projet</span></article>
+        <article><strong>1</strong><span>vision commune</span></article>
+      </div>
+    </section>
+
+    <section class="section map-section" id="carte">
+      <div class="section-title">
+        <p class="label">Carte interactive</p>
+        <h2>Parcours des lieux visités</h2>
+        <p>Clique sur les marqueurs pour afficher les photos et la vision 2050 de chaque lieu.</p>
+      </div>
+      <div class="map-shell">
+        <div id="map"></div>
+        <aside class="map-panel" id="mapPanel">
+          <span class="pill">Sélection</span>
+          <h3>Choisis un lieu sur la carte</h3>
+          <p>Les informations, photos et pistes d’amélioration apparaîtront ici.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section places" id="lieux">
+      <div class="section-title">
+        <p class="label">Vision 2050</p>
+        <h2>Trois lieux, trois leviers d’action</h2>
+      </div>
+      <div class="place-list" id="placeList"></div>
+    </section>
+
+    <section class="section conclusion" id="conclusion">
+      <p class="label">Conclusion</p>
+      <h2>Un Paris plus écologique passe aussi par ses habitants</h2>
+      <p>Le Paris de 2050 ne pourra pas se construire uniquement grâce aux nouvelles technologies. La transition écologique dépend également de la capacité des habitants à se reconnecter à leur environnement et à participer activement aux transformations urbaines.</p>
+      <p>Notre projet montre que certains lieux possèdent déjà des bases écologiques importantes. L’objectif n’est donc pas seulement de créer de nouveaux espaces, mais aussi d’améliorer, valoriser et reconnecter les citoyens à des lieux déjà existants afin de limiter les impacts climatiques futurs.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Projet 2050 — Environnement</span>
+    <a href="#top">Retour en haut ↑</a>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="script.js"></script>
+</body>
+</html>
